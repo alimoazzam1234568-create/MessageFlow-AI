@@ -1,0 +1,14 @@
+# Added by Arena auto-fix: standard ignores
+node_modules/
+dist/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.idea/
+*.bak
+__pycache__/
+*.pyc
